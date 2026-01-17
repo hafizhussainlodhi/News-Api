@@ -1,0 +1,72 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla News App</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .news-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        img { max-width: 100%; border-radius: 5px; }
+        h3 { font-size: 1.2em; color: #333; }
+        p { color: #666; font-size: 0.9em; }
+        .btn { display: inline-block; margin-top: 10px; color: blue; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>Tesla News - Latest Updates</h1>
+    <div id="news-list" class="news-container">Loading news...</div>
+
+    <script>
+        // Aapki API Key aur URL
+        const apiKey = '61ba444978034f3dae45fec16542c85a';
+        // NewsAPI.org ka sahi format:
+        const url = `https://newsapi.org/v2/everything?q=tesla&from=2026-01-15&sortBy=publishedAt&apiKey=${apiKey}`;
+
+        async function fetchNews() {
+            try {
+                const response = await fetch(url);
+                const data = await response.json();
+
+                if (data.status === "ok") {
+                    displayNews(data.articles);
+                } else {
+                    document.getElementById('news-list').innerHTML = `<p style="color:red;">Error: ${data.message}</p>`;
+                }
+            } catch (error) {
+                console.error("Fetching error:", error);
+                document.getElementById('news-list').innerHTML = "Failed to load news.";
+            }
+        }
+
+        function displayNews(articles) {
+            const container = document.getElementById('news-list');
+            container.innerHTML = ""; // Clear loader
+
+            articles.forEach(article => {
+                const card = document.createElement('div');
+                card.className = 'card';
+                
+                card.innerHTML = `
+                    <img src="${article.urlToImage || 'https://via.placeholder.com/300x150'}" alt="news">
+                    <h3>${article.title}</h3>
+                    <p>${article.description || 'No description available.'}</p>
+                    <a href="${article.url}" target="_blank" class="btn">Read Full Story</a>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // Function ko call karein
+        fetchNews();
+    </script>
+</body>
+</html> -->
+
+
+// fetch(`https://api.worldnewsapi.com/search-news?api-key=59d3fa9c26a04163ad565250607c95b8&text=pakistan`)
+//     .then(res => res.json())
+//     .then(res =>  console.log(res))
+//     .catch(err => console.log(err, "ye ek error hai"))

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body style="background-color: aliceblue;">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="Thenews-logo.svg" alt="Logo" height="35" class="d-inline-block align-text-top me-2">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 custom-nav-links">
+                <li class="nav-item"><a class="nav-link" href="#" id="Pakistan">Pakistan</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" id="Local">Local</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" id="Business">Business</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" id="Technology">Technology</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" id="Entertainment">Entertainment</a></li>
+                <li class="nav-item"><a class="nav-link" href="#" id="Sports">Sports</a></li>
+            </ul>
+            
+            <div class="d-flex search-box">
+                <input id="searchBarSection" class="form-control me-2" type="search" placeholder="Search news...">
+                <button class="btn btn-success px-4" type="submit">Search</button>
+            </div>
+        </div>
+    </div>
+</nav>
+    <div id="handing">
+        <h3>News is from&nbsp;<span id="newsName">----</span></h3>
+
+    </div>
+
+
+    <div class="d-flex flex-wrap justify-content-between mt-4" id="news">
+    </div>
+
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
